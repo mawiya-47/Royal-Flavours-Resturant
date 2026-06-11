@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #c5a059;
+  --color-brand-hover: #b08d4b;
+  --color-brand-muted: rgba(197, 160, 89, 0.08);
+  --color-brand-border: rgba(197, 160, 89, 0.25);
+  
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+/* Custom Design & Layout classes for "Frosted Glass Theme" */
+@layer utilities {
+  .glass-panel {
+    background-color: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(197, 160, 89, 0.05);
+  }
+
+  .glass-panel-dark {
+    background-color: rgba(24, 21, 16, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(197, 160, 89, 0.15);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.25);
+  }
+
+  .glass-card {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 24px -4px rgba(197, 160, 89, 0.03);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card:hover {
+    background-color: rgba(255, 255, 255, 0.55);
+    border-color: rgba(197, 160, 89, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px -4px rgba(197, 160, 89, 0.1);
+  }
+
+  .glass-interactive {
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .glass-interactive:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-color: rgba(197, 160, 89, 0.3);
+  }
+
+  .glass-input {
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(197, 160, 89, 0.15);
+    outline: none;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .glass-input:focus {
+    background-color: rgba(255, 255, 255, 0.6);
+    border-color: #c5a059;
+    box-shadow: 0 0 0 2px rgba(197, 160, 89, 0.15);
+  }
+
+  /* Frosted Glass ambient backgrounds */
+  .frosted-bg {
+    background: radial-gradient(circle_at 80% 25%, rgba(245, 241, 233, 0.7) 0%, transparent 60%),
+                radial-gradient(circle_at 15% 75%, rgba(253, 251, 247, 0.9) 0%, transparent 60%);
+    background-color: #FAF8F5;
+  }
+}
+
+/* Base custom styles to enforce cohesive typography and mood */
+body {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  color: #2a2a2a;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", Georgia, serif;
+}

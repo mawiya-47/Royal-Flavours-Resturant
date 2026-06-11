@@ -1,0 +1,6 @@
+{
+  "name": "Royal Flavors Restaurant",
+  "description": "A premium, responsive, full-stack restaurant website featuring a luxury light theme, real-time table reservations, menu ordering, an AI recommendation engine, and an elegant admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
