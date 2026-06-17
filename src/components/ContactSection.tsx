@@ -69,7 +69,7 @@ export default function ContactSection() {
                   <Phone className="h-5 w-5 text-[#C5A880] shrink-0" />
                   <div>
                     <p className="font-bold text-[#1F1A13]">Phone Hotlines</p>
-                    <a href="tel:03370338321" className="hover:underline">03370338321</a>
+                    <a href="tel:03462450941" className="hover:underline">03462450941</a>
                   </div>
                 </div>
 
@@ -77,7 +77,7 @@ export default function ContactSection() {
                   <Mail className="h-5 w-5 text-[#C5A880] shrink-0" />
                   <div>
                     <p className="font-bold text-[#1F1A13]">General Inquiries</p>
-                    <a href="mailto:muhammadmawiya5@gmail.com" className="hover:underline">muhammadmawiya5@gmail.com</a>
+                    <a href="mailto:arshmanhussain24@gmail.com" className="hover:underline">arshmanhussain24@gmail.com</a>
                   </div>
                 </div>
               </div>
@@ -99,11 +99,11 @@ export default function ContactSection() {
 
               <div className="flex justify-between items-center border-t border-stone-850 pt-3 text-[11px]">
                 <div>
-                  <p className="font-bold text-white">Muhammad Mawiya</p>
+                  <p className="font-bold text-white">Arshman Aijaz</p>
                   <p className="text-stone-450 text-[10px]">Senior Fullstack Engineer</p>
                 </div>
                 <a 
-                  href="mailto:muhammadmawiya5@gmail.com"
+                  href="mailto:arshmanhussain24@gmail.com"
                   className="bg-stone-900 border border-stone-800 hover:bg-[#C5A880] hover:text-[#1F1A13] px-3 py-1.5 rounded text-[10px] font-bold uppercase transition"
                 >
                   Contact Dev

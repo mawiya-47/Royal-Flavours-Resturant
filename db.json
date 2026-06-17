@@ -2,9 +2,9 @@
   "users": [
     {
       "id": "admin-user",
-      "fullName": "Muhammad Mawiya",
-      "email": "muhammadmawiya5@gmail.com",
-      "phone": "03370338321",
+      "fullName": "Arshman Aijaz",
+      "email": "arshmanhussain24@gmail.com",
+      "phone": "03462450941",
       "role": "admin",
       "address": "North Karachi, Karachi, Pakistan",
       "loyaltyPoints": 1000,
@@ -12,9 +12,9 @@
     },
     {
       "id": "cust-1781196633669",
-      "fullName": "Muhammad Mawiya",
-      "email": "muhammadmawiya322@gmail.com",
-      "phone": "03370338321",
+      "fullName": "Arshman Aijaz",
+      "email": "arshmanhussain24@gmail.com",
+      "phone": "03462450941",
       "role": "customer",
       "address": "North Karachi, Karachi, Pakistan",
       "loyaltyPoints": 50,
@@ -280,8 +280,8 @@
     {
       "id": "ord-1002",
       "customerId": "admin-user",
-      "customerName": "Muhammad Mawiya",
-      "phone": "03370338321",
+      "customerName": "Arshman Aijaz",
+      "phone": "03462450941",
       "address": "North Karachi, Karachi, Pakistan",
       "items": [
         {

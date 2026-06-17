@@ -89,8 +89,8 @@ function loadDB(): Database {
       users: [
         {
           id: "admin-user",
-          fullName: "Muhammad Mawiya",
-          email: "muhammadmawiya5@gmail.com",
+          fullName: "Arshman Aijaz",
+          email: "arshmanhussain24@gmail.com",
           phone: "03370338321",
           role: "admin",
           address: "North Karachi, Karachi, Pakistan",
@@ -122,7 +122,7 @@ function loadDB(): Database {
         {
           id: "ord-1002",
           customerId: "admin-user",
-          customerName: "Muhammad Mawiya",
+          customerName: "Arshman Aijaz",
           phone: "03370338321",
           address: "North Karachi, Karachi, Pakistan",
           items: [
@@ -232,7 +232,7 @@ async function startServer() {
     }
 
     // Assign role 'admin' for user-creator email
-    const isOwnerEmail = email.toLowerCase() === "muhammadmawiya5@gmail.com";
+    const isOwnerEmail = email.toLowerCase() === "arshmanhussain24@gmail.com";
     const newUser: User = {
       id: "cust-" + Date.now(),
       fullName,

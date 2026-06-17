@@ -199,7 +199,7 @@ export default function ReservationSection() {
                   <input
                     type="tel"
                     required
-                    placeholder="e.g. 03370338321"
+                    placeholder="e.g. 03462450941"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="w-full bg-white/40 border border-stone-200 rounded-xl p-3 text-xs text-[#2a2a2a] outline-none focus:border-brand"

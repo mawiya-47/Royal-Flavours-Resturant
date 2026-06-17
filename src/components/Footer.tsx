@@ -100,11 +100,11 @@ export default function Footer({ setCurrentTab }: FooterProps) {
               </li>
               <li className="flex items-center space-x-2.5">
                 <Phone className="h-4 w-4 text-brand shrink-0" />
-                <a href="tel:03370338321" className="hover:text-white transition">03370338321</a>
+                <a href="tel:03462450941" className="hover:text-white transition">03462450941</a>
               </li>
               <li className="flex items-center space-x-2.5">
                 <Mail className="h-4 w-4 text-brand shrink-0" />
-                <a href="mailto:muhammadmawiya5@gmail.com" className="hover:text-white transition">muhammadmawiya5@gmail.com</a>
+                <a href="mailto:arshmanhussain24@gmail.com" className="hover:text-white transition">arshmanhussain24@gmail.com</a>
               </li>
               <li className="flex items-center space-x-2.5">
                 <Clock className="h-4 w-4 text-brand shrink-0" />
@@ -156,14 +156,14 @@ export default function Footer({ setCurrentTab }: FooterProps) {
           <div className="flex items-center space-x-1.5 font-light">
             <span>Made with ❤️ by</span>
             <a 
-              href="mailto:muhammadmawiya5@gmail.com" 
+              href="mailto:arshmanhussain24@gmail.com" 
               className="font-bold text-brand hover:underline"
             >
-              Muhammad Mawiya
+              Arshman Aijaz
             </a>
           </div>
           <p className="text-[10px] text-stone-500 tracking-wider font-mono">
-            Sector 11-A Power House Karachi • 03370338321
+            Sector 11-A Power House Karachi • 03462450941 •
           </p>
         </div>
 

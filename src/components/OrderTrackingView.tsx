@@ -33,7 +33,7 @@ export default function OrderTrackingView({
       setOrder({
         id: "ord-sim-453",
         customerId: "simulated-id",
-        customerName: "Muhammad Mawiya",
+        customerName: "Arshman Aijaz",
         phone: "03370338321",
         address: "North Karachi, Karachi, Pakistan",
         items: [],

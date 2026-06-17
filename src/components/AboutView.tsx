@@ -4,7 +4,7 @@ import { Compass, Trophy, Heart, Award, ShieldCheck, Sparkles, ChefHat } from 'l
 export default function AboutView() {
   const team = [
     {
-      name: "Chef Muhammad Mawiya",
+      name: "Chef Arshman Aijaz",
       role: "Executive Head Chef",
       bio: "20+ years mastering Desi heavy mutton recipes and coal grilling. Champion of organic Pakistani spices.",
       image: "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=300&q=80"
@@ -54,7 +54,7 @@ export default function AboutView() {
               Of Premium Gastronomy
             </h2>
             <p className="text-stone-600 text-sm leading-relaxed">
-              Founded in 2026 under the vision of Muhammad Mawiya, Royal Flavors was born out of a simple but uncompromising mandate: to build a palace where people don't just eat, but undergo a complete royal sensory experience.
+              Founded in 2026 under the vision of Arshman Aijaz, Royal Flavors was born out of a simple but uncompromising mandate: to build a palace where people don't just eat, but undergo a complete royal sensory experience.
             </p>
             <p className="text-stone-600 text-sm leading-relaxed">
               Every dish we cook, from our heavy mutton Biryani to the pan-seared Garlic prawns, represents hundreds of hours of perfection. We source original grains from high-altitude fields, import saffron directly, and wood fire all BBQs on localized coal pits.

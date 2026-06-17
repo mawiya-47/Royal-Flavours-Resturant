@@ -20,7 +20,7 @@ export default function CheckoutView({
   setActiveOrder
 }: CheckoutViewProps) {
   const [fullName, setFullName] = useState(user?.fullName || '');
-  const [phone, setPhone] = useState(user?.phone || '03370338321');
+  const [phone, setPhone] = useState(user?.phone || '03462450941');
   const [address, setAddress] = useState(user?.address || 'North Karachi, Karachi, Pakistan');
   const [paymentMethod, setPaymentMethod] = useState<'Stripe' | 'PayPal' | 'Cash on Delivery'>('Cash on Delivery');
   
